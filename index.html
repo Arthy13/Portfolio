@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>sree portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arthy Sree S | UI/UX Designer</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<!-- Particles -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Floating Navigation Buttons */
+.nav-buttons {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 1000;
+}
+.nav-buttons button {
+  background: #0a0a0a;
+  border: 1px solid #00ffff;
+  color: #00ffff;
+  padding: 8px 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.nav-buttons button:hover {
+  background: #00ffff;
+  color: #0a0a0a;
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  color: #ccc;
+  border-top: 1px solid #00ffff;
+  margin-top: 50px;
+  font-size: 0.9rem;
+}
+
+/* Project Images */
+.project-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  object-fit: cover;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Particles -->
+<div id="particles-js"></div>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+
+<!-- NAV Buttons -->
+<div class="nav-buttons">
+  <button onclick="scrollToSection('#header')">Home</button>
+  <button onclick="scrollToSection('#skills')">Skills</button>
+  <button onclick="scrollToSection('#projects')">Projects</button>
+  <button onclick="scrollToSection('#contact')">Contact</button>
+</div>
+
+<!-- HERO -->
+<header id="header">
+  <h1>ARTHY SREE S</h1>
+ <div class="slide-titles">
+  <span class="slide-item">UI/UX Designer</span>
+  <span class="slide-item">Chatbot Developer</span>
+  <span class="slide-item">Python Learner</span>
+  <span class="slide-item">Problem Solver</span>
+</div>
+
+  <p>Hello! I’m  am a final-year B.Sc Computer Science student specializing in Artificial Intelligence and Machine Learning. An aspiring developer currently focusing on Python and chatbot development. I enjoy experimenting with conversational AI and learning how to make technology more helpful and easy to use. I’m still exploring my path in tech, and I like improving step-by-step through hands-on projects and self-learning. When I’m not coding, I enjoy spending time online researching new ideas, learning tools, and exploring different areas in tech.</p>
+</header>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <div class="skill">Python</div>
+    <div class="skill">Chatbot Development</div>
+    <div class="skill">Basic Web Development</div>
+    <div class="skill">Problem Solving</div>
+    <div class="skill">Continuous Learning</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <h2>Projects</h2>
+  <div class="projects-container">
+
+    <div class="project-card">
+      <h3>AI Banking Chatbot – Academic Group Project</h3>
+      <p>Built a bilingual (Tamil + English) banking chatbot with AI-powered responses. Implemented natural language processing to answer common banking queries. Focused on enhancing user experience and accessibility.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>SOLAR POWERED BUS SHELTER</h3>
+      <p>Back End: IoT Modules (ESP32, Neo-6M GPS, LCD, Sensors). This smart bus shelter is powered by solar energy and includes features such as real-time bus arrival display using a GPS module, an LCD screen for status updates, and an alarm system with audio output.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Me</h2>
+  <p>I’m always open to exciting opportunities and collaborations! Feel free to reach out for projects, internships, or just to say hi. I’ll get back to you as soon as possible.</p>
+  <a href="mailto:arthysree13@gmail.com">arthysree13@gmail.com</a>
+</section>
+
+<!-- SOUND -->
+<audio id="hover-sfx" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+
+<!-- FOOTER -->
+<footer>
+  <p>– Thanks for visiting –</p>
+  <p>© 2026 Arthy Sree S — All Rights Reserved</p>
+</footer>
+
+<script>
+// Smooth scrolling
+function scrollToSection(sectionId) {
+  const section = document.querySelector(sectionId);
+  if (section) section.scrollIntoView({ behavior: 'smooth' });
+}
+
+// GSAP animations for projects
+gsap.registerPlugin(ScrollTrigger);
+gsap.utils.toArray('.project-card').forEach((el,i)=>{
+  gsap.from(el,{
+    scrollTrigger:{trigger: el, start: "top 80%"},
+    opacity:0,
+    y:50,
+    duration:0.8,
+    delay:i*0.2,
+    ease:"power3.out"
+  });
+});
+</script>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
